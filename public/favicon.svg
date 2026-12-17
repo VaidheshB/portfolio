@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#161514"/>
+  <rect x="3" y="3" width="58" height="58" rx="11" stroke="#E8E4DC" stroke-opacity="0.2" stroke-width="1.5"/>
+  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#F7F5F0" font-family="Georgia, serif" font-size="26" font-style="italic">VB</text>
+</svg>
